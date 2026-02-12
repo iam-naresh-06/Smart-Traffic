@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+kafka-python
+boto3
+python-dotenv
+numpy
+pytest

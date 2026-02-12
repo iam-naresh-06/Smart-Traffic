@@ -1,0 +1,8 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.5, pytest-9.0.2, pluggy-1.6.0
+rootdir: C:\Users\maste\OneDrive\Documents\Skcet\Projects\Smart Traffic\ml-service
+collected 1 item
+
+tests\test_basics.py .                                                   [100%]
+
+============================== 1 passed in 7.72s ==============================

@@ -1,0 +1,24 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.5, pytest-9.0.2, pluggy-1.6.0
+rootdir: C:\Users\maste\OneDrive\Documents\Skcet\Projects\Smart Traffic\ml-service
+collected 0 items / 1 error
+
+=================================== ERRORS ====================================
+____________________ ERROR collecting tests/test_basics.py ____________________
+ImportError while importing test module 'C:\Users\maste\OneDrive\Documents\Skcet\Projects\Smart Traffic\ml-service\tests\test_basics.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\Users\maste\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_basics.py:2: in <module>
+    from main import app
+E   ImportError: cannot import name 'app' from 'main' (C:\Users\maste\OneDrive\Documents\Skcet\Projects\Smart Traffic\ml-service\main.py)
+------------------------------- Captured stdout -------------------------------
+File 'traffic_sample.mp4' not found. Switching to Webcam (0).
+Warning: Kafka not connected: NoBrokersAvailable
+Loading YOLO Model...
+=========================== short test summary info ===========================
+ERROR tests/test_basics.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+============================== 1 error in 6.96s ===============================
